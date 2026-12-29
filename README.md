@@ -1,6 +1,7 @@
 # Prerequisites
 # testing semantic versioning
-- JDK 21
+#####
+- JDK 32
 - Maven 3.9 
 - MySQL 8
 
